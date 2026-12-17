@@ -20,7 +20,7 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="skip" href="#flower-factory">Skip to the proposal</a>
+  <a class="skip" href="#philosophy">Skip to the proposal</a>
 
   <header class="topbar">
     <a class="brand" href="#top">
@@ -29,10 +29,9 @@
     </a>
     <nav aria-label="Chapters">
       <ul>
-        <li><a href="#flower-factory">The flower factory</a></li>
+        <li><a href="#philosophy">Philosophy</a></li>
         <li><a href="#hope-risks">Hope Risks</a></li>
         <li><a href="#potential-actualization">Potential Actualization</a></li>
-        <li><a href="#why-bother">Why bother?</a></li>
         <li><a href="#the-plan">The Plan</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -72,19 +71,18 @@
     </section>
 
     <!-- ===== Chapters ===== -->
-    <!-- Chapter numbers count in binary with . and I : . = 0, I = 1, I. = 2, II = 3, I.. = 4 -->
+    <!-- Chapter numbers count in binary with . and I : . = 0, I = 1, I. = 2, II = 3 -->
 
-    <article class="sheet" id="flower-factory" aria-labelledby="h-factory">
-      <h2 id="h-factory" class="chapter">
+    <article class="sheet" id="philosophy" aria-labelledby="h-philosophy">
+      <h2 id="h-philosophy" class="chapter">
         <span class="plate" aria-hidden="true"><span class="plate__word">Chapter</span><span class="plate__num">.</span></span>
-        <span class="visually-hidden">Chapter Zero: </span>The flower factory
+        <span class="visually-hidden">Chapter Zero: </span>Philosophy
       </h2>
 
-      <p>Suppose there's a factory that can make absolutely anything. You ask it for a pencil.</p>
-      <p>Out comes a drawing of a flower.</p>
-      <p>It's <em>exactly</em> the flower you were going to draw, down to the one wonky petal you'd have stared at for a bit and decided you liked.</p>
-      <p>You still want the pencil.</p>
-      <p class="callout">It's surprisingly easy to design a utopia and leave out the part where you get to do things.</p>
+      <p>Given the <em>is-ought problem</em>, nihilism is the default state of existence. There is no absolute reason to, but often forgotten, <u>it goes both ways</u>, hence <strong>there is no reason to not</strong>. We have wants, so a beautiful truth is that we simply can declare our wants, and work to fulfill them (aka 'meaning of life' or 'purpose'). These wants we follow are called <em>terminal goals</em> (TG). Why? Literally, <em>"because I said so"</em>.</p>
+      <p>The (epistemic) progress of human morality can be generalized to expose a convergence on <em>Autonomy</em>: One may do whatever they please, <em>except</em> directly affect another agent unconsensually. While we don't yet know the rule behind what we consent to, we can usually discern whether we consent to something, as well as predict the consent of others and ask if we are uncertain.</p>
+      <p>When one can't consent (eg: children; dogs) we should make choices in service of their <em>probable</em> wants (eg: positive wellbeing). This leads to my preferred flavor of this moral theory, which has an imperative for one to actively make positive another agent's wellbeing, assuming their own positive wellbeing can be maintained. Mmm, strawberry! This morality may be enforced by setting boundaries. Literally, <em>"you're not invited to my birthday party"</em>, or <em>"what the heck bro"</em>.</p>
+      <p class="aside">You may see that this approximates our morals well. Footnote <em>.A</em> links to my reasoning, discovered issues, and a more thorough.</p>
     </article>
 
     <article class="sheet sheet--risks" id="hope-risks" aria-labelledby="h-risks">
@@ -93,28 +91,41 @@
         <span class="visually-hidden">Chapter One: </span>Hope Risks
       </h2>
 
-      <p>"Is there any hope?" is a very different question from "Are you feeling hopeful?"</p>
-      <p>You can feel absolutely hopeless and still have a chance. You can also be in a terrific mood five minutes after your last chance slipped by.</p>
-      <p id="three-ways">A <strong>Hope Risk</strong> is the risk of losing, for good, the ability to make progress on something you care about for its own sake. Here are three ways that could happen to a whole civilization.</p>
+      <p><em>Hope Risks</em> (HR) are the risks of no longer being able to progress our terminal goals. In other words, <u>there is no hope left</u>, also known as doom. Within the context of our TGs, HRs are <em>very bad</em>, so we should avoid them. The probability of HRs in comparison to how equipped we are to handle them is <strong>unacceptably</strong> high. Project HRPA aims to make humanity competent enough to manage HRs.</p>
+      <p id="examples">Examples include</p>
 
-      <div class="crates" role="list" aria-labelledby="three-ways">
-        <section class="crate" role="listitem" aria-labelledby="h-extinction">
-          <h3 id="h-extinction">Extinction</h3>
-          <p>Imagine an engineered pandemic that kills every last human. Every half-built city stays half-built. Every unfinished story stays unfinished. And those are just the things somebody got around to starting.</p>
+      <div class="crates" role="list" aria-labelledby="examples">
+        <section class="crate" role="listitem" aria-labelledby="h-x">
+          <h3 id="h-x"><em>Existential Risks</em> (x risks)</h3>
+          <p class="crate__gist">We'd go extinct.</p>
+          <ul>
+            <li>Nuclear war</li>
+            <li>Engineered pandemics</li>
+          </ul>
         </section>
-        <section class="crate" role="listitem" aria-labelledby="h-suffering">
-          <h3 id="h-suffering">Suffering</h3>
-          <p>Imagine that everywhere humanity goes, even to the stars, factory farming goes too. Eventually it's so deeply entrenched that nobody can ever put a stop to it.</p>
-          <p>For the animals on factory farms here on Earth, the suffering part of this thought experiment is already happening.</p>
+        <section class="crate" role="listitem" aria-labelledby="h-s">
+          <h3 id="h-s"><em>Hyperexistential / Suffering Risks</em> (s risks)</h3>
+          <p class="crate__gist">We'd rather be extinct.</p>
+          <ul>
+            <li>Sadists torturing us indefinetly</li>
+            <li>Factory farming
+              <p class="aside">This one is happening right now at <u>our hands</u>, to our nonhuman animal friends.</p>
+            </li>
+          </ul>
         </section>
-        <section class="crate" role="listitem" aria-labelledby="h-pets">
-          <h3 id="h-pets">Being kept as pets</h3>
-          <p>Suppose some very considerate aliens, or a sufficiently capable AI, take over the care and feeding of humanity. Everybody gets excellent food, plenty of affection and a nice big enclosure. Somebody else makes all the important decisions, forever.</p>
-          <p>You can even vote. It's one of the games.</p>
+        <section class="crate" role="listitem" aria-labelledby="h-n">
+          <h3 id="h-n"><em>Nonbinary</em></h3>
+          <p class="crate__gist">Other intelligent agents with different TGs</p>
+          <p class="aside">These could be very bad even if slightly different, <em>especially</em> in regards to morals.</p>
+          <p class="aside">Note these <em>don't</em> have to be x / s risks: Imagine us being kept as pets. While we may have positive wellbeing, our other TGs are nulled, which we don't want.</p>
+          <ul>
+            <li>Aliens</li>
+            <li>AGI</li>
+          </ul>
         </section>
       </div>
 
-      <p>One half of Project HRPA is figuring out how to prevent futures like these. What would be the first sign of trouble? What could you do then that you couldn't do ten years later?</p>
+      <p>Together, these are all hope risks. It's in everyone's interest to avoid them.</p>
     </article>
 
     <article class="sheet sheet--hope" id="potential-actualization" aria-labelledby="h-pa">
@@ -123,47 +134,26 @@
         <span class="visually-hidden">Chapter Two: </span>Potential Actualization
       </h2>
 
-      <p>Suppose humanity survives for another million years. Wonderful. Does the kid who's fourteen today get to have a childhood?</p>
-      <p>There's a deadline on that one, too.</p>
-      <p>Imagine your ideal life. Where do you wake up? Who lives close enough to come over on a whim? What do you spend a perfectly ordinary Tuesday doing?</p>
-      <p>Maybe you'd like to get out of bed without hurting, hear people call you by the right name and spend the afternoon drawing flowers with a friend.</p>
-      <p>Maybe you'd like to do all that on another planet.</p>
-      <p>The other half of Project HRPA, <strong>Potential Actualization</strong>, is about finding out just how much of that life is possible and putting the means to live it in your hands. Other people get the same say over their lives that you get over yours.</p>
-      <p>As any good programmer will tell you, keeping the world from ending and making it a lovely place to live can be parallelized.</p>
-    </article>
-
-    <article class="sheet" id="why-bother" aria-labelledby="h-why">
-      <h2 id="h-why" class="chapter">
-        <span class="plate" aria-hidden="true"><span class="plate__word">Chapter</span><span class="plate__num">II</span></span>
-        <span class="visually-hidden">Chapter Three: </span>Why bother?
-      </h2>
-
-      <p>Is there some absolute reason, written into the laws of physics, to try to bring about utopia?</p>
-      <p class="callout">There is no absolute reason to, but… there is no reason to not.</p>
-      <p>You're allowed to pick a purpose. Why? Literally, "because I said so".</p>
-      <p>That answer works beautifully when you're picking a purpose for yourself. It loses quite a bit of its charm when you're picking one for somebody else.</p>
+      <p><em>Potential Actualization</em> (PA) is to positively progress our terminal goals to their <em>full</em> potential. This means both reducing the <em>negative</em> actualization of our TGs (eg: HRs; the suffering of the contemporary world) as well as actualizing the potential <em>positive</em> progression of our TGs (eg: your ideal life). Bear in mind that these are not in opposition to each other, as they can and <u>should</u> be parallelized, like any good programmer will tell you.</p>
+      <p>Imagine your perfect life. Positively progressing our TGs includes that, within the scope of what's moral and physically possible. A reason I work on Project HRPA is because things I want, like a normal childhood, freedom from mental / physical disability, as well as to live life as my true self, weren't afforded to me, and I don't foresee it in the near future (I also don't have access to therapy).</p>
+      <p>This is Potential Actualization, and it's in everyone's interest.</p>
     </article>
 
     <article class="sheet" id="the-plan" aria-labelledby="h-plan">
       <h2 id="h-plan" class="chapter">
-        <span class="plate" aria-hidden="true"><span class="plate__word">Chapter</span><span class="plate__num">I..</span></span>
-        <span class="visually-hidden">Chapter Four: </span>The Plan
+        <span class="plate" aria-hidden="true"><span class="plate__word">Chapter</span><span class="plate__num">II</span></span>
+        <span class="visually-hidden">Chapter Three: </span>The Plan
       </h2>
 
-      <p>Four years of trying to figure out how to do all of this single-handedly did yield one fairly important result.</p>
-      <p>The path forward is <em>plural</em>. People together, each good at something the others are hopeless at, are enough.</p>
-      <p>Step one? <strong>Assemble some passionate nerds.</strong></p>
-      <p>The proposal is to form the <strong>Project HRPA Council</strong>. Its first job would be to find problems where a handful of people could make a difference. Who's already working on each one? Where are they stuck? Who's missing from the room?</p>
-      <p>Take the flower. Say you're writing a drawing program for people whose hands shake. You've got it smoothing out the lines beautifully. Then somebody tries it.</p>
-      <p>"Hang on. How do you tell it which wiggles to keep?"</p>
-      <p>That's somebody you want in the room. Preferably on day one.</p>
-      <p class="callout">Come join the Project HRPA Council. ;)</p>
+      <p>I, and most if not all other humans, are not smart enough to figure out how to mitigate Hope Risks and achieve Potential Actualization on their own. I've tried for <em>four</em> years, before realizing that the path forward is <u>plural</u>. People together, specializing, unifying, and forming a greater whole, are enough.</p>
+      <p>The first <em>instrumental</em> goal that I set in service of our <em>terminal</em> goals is to assemble some passionate nerds, so we may set aside our differences and put our heads together to figure out how to work on these, forming <strong>The Project HRPA Council</strong>.</p>
+      <p class="callout">So, I call upon you to join me, in making a more hopeful future ;)</p>
+      <p class="signoff">Mira, from Mirana's Proposal for Hope Risks and Potential Actualization, signing off.</p>
     </article>
 
     <section class="contact" id="contact" aria-labelledby="h-contact">
       <h2 id="h-contact">Contact</h2>
-      <p>What would you love to work on if you had someone to work on it with?</p>
-      <p>That's plenty for a first email.</p>
+      <p>To contact us, simply open your mail app. We have <em>all</em> the online mail addresses, so you need not worry about using the right username, though the preferred one is <code>contact</code>. Spam will be sent to the fraud reporting center of your jurisdiction. If you do not know if you are spamming or not, you are not spamming, and feel free to send it to us! <em>Pretty please</em> do not spam us. We really do not appreciate that.</p>
       <p><a class="button" href="mailto:contact@projecthrpa.org">Email contact@projecthrpa.org</a></p>
     </section>
   </main>
@@ -171,7 +161,7 @@
   <footer class="footer">
     <img src="assets/flower-96.png" alt="" width="48" height="48">
     <p>Project HRPA</p>
-    <p class="credits">Words: Mira, with ChatGPT<br>Flower: Mira<br>Site: Claude</p>
+    <p class="credits">Words: Mira<br>Flower: Mira<br>Site: Claude</p>
   </footer>
 </body>
 </html>
