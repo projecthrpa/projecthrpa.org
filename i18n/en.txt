@@ -1,0 +1,76 @@
+# English (the original)
+# One `key = value` per line. Markers: *em*, **strong**, __underline__, `code`.
+# After editing, run: python3 i18n/build.py
+
+meta.title = Mirana's Proposal | Project HRPA
+meta.description = The world is awful. The world is better. The world can be better. Mirana's Proposal for Hope Risks and Potential Actualization.
+meta.og_title = Mirana's Proposal
+meta.og_description = The world is awful. The world is better. The world can be better.
+
+ui.skip = Skip to the proposal
+ui.nav_label = Chapters
+ui.lang_label = Language
+nav.philosophy = Philosophy
+nav.risks = Hope Risks
+nav.pa = Potential Actualization
+nav.plan = The Plan
+nav.contact = Contact
+
+hero.alt = Mirana's Proposal
+hero.subtitle = For Hope Risks and Potential Actualization
+hero.byline = By Mirana Mateo
+hero.readaloud = If you use a screen reader, here's a human readaloud!
+hero.readaloud_download = Download the readaloud (m4a)
+band.tagline = The world is awful. The world is better. The world can be better.
+band.credit = after Max Roser
+
+chapter.word = Chapter
+chapter.0.sr = Chapter Zero:
+chapter.1.sr = Chapter One:
+chapter.2.sr = Chapter Two:
+chapter.3.sr = Chapter Three:
+
+ch0.title = Philosophy
+ch0.p1 = Given the *is-ought problem*, nihilism is the default state of existence. There is no absolute reason to, but often forgotten, __it goes both ways__, hence **there is no reason to not**. We have wants, so a beautiful truth is that we simply can declare our wants, and work to fulfill them (aka 'meaning of life' or 'purpose'). These wants we follow are called *terminal goals* (TG). Why? Literally, *"because I said so"*.
+ch0.p2 = The (epistemic) progress of human morality can be generalized to expose a convergence on *Autonomy*: One may do whatever they please, *except* directly affect another agent unconsensually. While we don't yet know the rule behind what we consent to, we can usually discern whether we consent to something, as well as predict the consent of others and ask if we are uncertain.
+ch0.p3 = When one can't consent (eg: children; dogs) we should make choices in service of their *probable* wants (eg: positive wellbeing). This leads to my preferred flavor of this moral theory, which has an imperative for one to actively make positive another agent's wellbeing, assuming their own positive wellbeing can be maintained. Mmm, strawberry! This morality may be enforced by setting boundaries. Literally, *"you're not invited to my birthday party"*, or *"what the heck bro"*.
+ch0.aside = You may see that this approximates our morals well. Footnote *.A* links to my reasoning, discovered issues, and a more thorough.
+
+ch1.title = Hope Risks
+ch1.p1 = *Hope Risks* (HR) are the risks of no longer being able to progress our terminal goals. In other words, __there is no hope left__, also known as doom. Within the context of our TGs, HRs are *very bad*, so we should avoid them. The probability of HRs in comparison to how equipped we are to handle them is **unacceptably** high. Project HRPA aims to make humanity competent enough to manage HRs.
+ch1.examples = Examples include
+ch1.x.title = *Existential Risks* (x risks)
+ch1.x.gist = We'd go extinct.
+ch1.x.e1 = Nuclear war
+ch1.x.e2 = Engineered pandemics
+ch1.s.title = *Hyperexistential / Suffering Risks* (s risks)
+ch1.s.gist = We'd rather be extinct.
+ch1.s.e1 = Sadists torturing us indefinetly
+ch1.s.e2 = Factory farming
+ch1.s.e2_note = This one is happening right now at __our hands__, to our nonhuman animal friends.
+ch1.n.title = *Nonbinary*
+ch1.n.gist = Other intelligent agents with different TGs
+ch1.n.note1 = These could be very bad even if slightly different, *especially* in regards to morals.
+ch1.n.note2 = Note these *don't* have to be x / s risks: Imagine us being kept as pets. While we may have positive wellbeing, our other TGs are nulled, which we don't want.
+ch1.n.e1 = Aliens
+ch1.n.e2 = AGI
+ch1.p2 = Together, these are all hope risks. It's in everyone's interest to avoid them.
+
+ch2.title = Potential Actualization
+ch2.p1 = *Potential Actualization* (PA) is to positively progress our terminal goals to their *full* potential. This means both reducing the *negative* actualization of our TGs (eg: HRs; the suffering of the contemporary world) as well as actualizing the potential *positive* progression of our TGs (eg: your ideal life). Bear in mind that these are not in opposition to each other, as they can and __should__ be parallelized, like any good programmer will tell you.
+ch2.p2 = Imagine your perfect life. Positively progressing our TGs includes that, within the scope of what's moral and physically possible. A reason I work on Project HRPA is because things I want, like a normal childhood, freedom from mental / physical disability, as well as to live life as my true self, weren't afforded to me, and I don't foresee it in the near future (I also don't have access to therapy).
+ch2.p3 = This is Potential Actualization, and it's in everyone's interest.
+
+ch3.title = The Plan
+ch3.p1 = I, and most if not all other humans, are not smart enough to figure out how to mitigate Hope Risks and achieve Potential Actualization on their own. I've tried for *four* years, before realizing that the path forward is __plural__. People together, specializing, unifying, and forming a greater whole, are enough.
+ch3.p2 = The first *instrumental* goal that I set in service of our *terminal* goals is to assemble some passionate nerds, so we may set aside our differences and put our heads together to figure out how to work on these, forming **The Project HRPA Council**.
+ch3.callout = So, I call upon you to join me, in making a more hopeful future ;)
+ch3.signoff = Mira, from Mirana's Proposal for Hope Risks and Potential Actualization, signing off.
+
+contact.title = Contact
+contact.p1 = To contact us, simply open your mail app. We have *all* the online mail addresses, so you need not worry about using the right username, though the preferred one is `contact`. Spam will be sent to the fraud reporting center of your jurisdiction. If you do not know if you are spamming or not, you are not spamming, and feel free to send it to us! *Pretty please* do not spam us. We really do not appreciate that.
+contact.button = Email contact@projecthrpa.org
+
+footer.words = Words: Mira
+footer.flower = Flower: Mira
+footer.site = Site: Claude

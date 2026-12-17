@@ -1,0 +1,80 @@
+# Spanish: Gemini's translation, checked and edited by Claude
+# One `key = value` per line. Markers: *em*, **strong**, __underline__, `code`.
+# After editing, run: python3 i18n/build.py
+
+meta.title = La propuesta de Mirana | Project HRPA
+meta.description = El mundo es terrible. El mundo está mejor. El mundo puede estar mejor. La propuesta de Mirana sobre los riesgos para la esperanza y la realización del potencial.
+meta.og_title = La propuesta de Mirana
+meta.og_description = El mundo es terrible. El mundo está mejor. El mundo puede estar mejor.
+
+ui.skip = Saltar a la propuesta
+ui.nav_label = Capítulos
+ui.lang_label = Idioma
+nav.philosophy = Filosofía
+nav.risks = Riesgos para la esperanza
+nav.pa = Realización del potencial
+nav.plan = El plan
+nav.contact = Contacto
+
+notice.ai = Aviso: esta traducción está escrita por completo por IA. Gemini la tradujo del original en inglés y Claude la revisó. Si algo suena raro, la página en inglés es la original.
+notice.link = Leer en inglés
+
+hero.alt = La propuesta de Mirana
+hero.subtitle = Sobre los riesgos para la esperanza y la realización del potencial
+hero.byline = Por Mirana Mateo
+hero.readaloud = Si usas un lector de pantalla, ¡aquí tienes una lectura en voz alta hecha por una persona! (La grabación está en inglés.)
+hero.readaloud_download = Descargar la lectura en voz alta (m4a, inglés)
+band.tagline = El mundo es terrible. El mundo está mejor. El mundo puede estar mejor.
+band.credit = adaptado de Max Roser
+
+chapter.word = Capítulo
+chapter.0.sr = Capítulo cero:
+chapter.1.sr = Capítulo uno:
+chapter.2.sr = Capítulo dos:
+chapter.3.sr = Capítulo tres:
+
+ch0.title = Filosofía
+ch0.p1 = Dado el *problema del ser y el deber ser*, el nihilismo es el estado por defecto de la existencia. No hay ninguna razón absoluta para hacer algo, pero suele olvidarse que __funciona en ambos sentidos__, y por tanto **no hay ninguna razón para no hacerlo**. Tenemos deseos, así que una verdad hermosa es que simplemente podemos declarar lo que queremos y trabajar para cumplirlo (es decir, el «sentido de la vida» o «propósito»). Esos deseos que perseguimos se llaman *objetivos terminales* (OT). ¿Por qué? Literalmente, *«porque lo digo yo»*.
+ch0.p2 = El progreso (epistémico) de la moral humana puede generalizarse para revelar una convergencia hacia la *Autonomía*: cada persona puede hacer lo que le plazca, *excepto* afectar directamente a otro agente sin su consentimiento. Aunque todavía no conocemos la regla detrás de aquello a lo que damos consentimiento, normalmente podemos discernir si consentimos algo, así como predecir el consentimiento de los demás y preguntar cuando hay dudas.
+ch0.p3 = Cuando alguien no puede dar su consentimiento (p. ej.: niños; perros), debemos tomar decisiones al servicio de sus deseos *probables* (p. ej.: un bienestar positivo). Esto me lleva a mi sabor favorito de esta teoría moral, que incluye el imperativo de trabajar activamente para que el bienestar de otro agente sea positivo, siempre que se pueda mantener el bienestar positivo propio. ¡Mmm, de fresa! Esta moral puede hacerse valer poniendo límites. Literalmente, *«ya no te invito a mi cumpleaños»*, o *«qué rayos, bro»*.
+ch0.aside = Puedes ver que esto se aproxima bastante bien a nuestra moral. La nota al pie *.A* enlaza a mi razonamiento, los problemas descubiertos y una más exhaustiva.
+
+ch1.title = Riesgos para la esperanza
+ch1.p1 = Los *riesgos para la esperanza* (RE) son los riesgos de dejar de poder avanzar hacia nuestros objetivos terminales. En otras palabras, __ya no queda esperanza__, lo que también se conoce como «se acabó». Dentro del contexto de nuestros OT, los RE son *muy malos*, así que debemos evitarlos. La probabilidad de los RE en comparación con nuestra preparación para afrontarlos es **inaceptablemente** alta. Project HRPA busca hacer a la humanidad lo bastante competente como para gestionar los RE.
+ch1.examples = Algunos ejemplos son
+ch1.x.title = *Riesgos existenciales* (riesgos X)
+ch1.x.gist = Nos extinguiríamos.
+ch1.x.e1 = Guerra nuclear
+ch1.x.e2 = Pandemias diseñadas
+ch1.s.title = *Riesgos hiperexistenciales / de sufrimiento* (riesgos S)
+ch1.s.gist = Preferiríamos habernos extinguido.
+ch1.s.e1 = Personas sádicas torturándonos indefinidamente
+ch1.s.e2 = Ganadería industrial
+ch1.s.e2_note = Este está ocurriendo ahora mismo por __nuestra mano__, a nuestros amigos los animales no humanos.
+ch1.n.title = *No binarios*
+ch1.n.gist = Otros agentes inteligentes con OT diferentes
+ch1.n.note1 = Estos podrían ser muy malos incluso si difieren apenas un poco, *especialmente* en cuanto a la moral.
+ch1.n.note2 = Fíjate en que *no* tienen por qué ser riesgos X ni S: imagina que nos tuvieran como mascotas. Aunque pudiéramos tener un bienestar positivo, nuestros demás OT quedarían anulados, y eso no lo queremos.
+ch1.n.e1 = Extraterrestres
+ch1.n.e2 = IAG
+ch1.p2 = En conjunto, todos estos son riesgos para la esperanza. A todo el mundo le conviene evitarlos.
+
+ch2.title = Realización del potencial
+ch2.p1 = La *realización del potencial* (RP) consiste en hacer progresar positivamente nuestros objetivos terminales hasta su *pleno* potencial. Esto significa tanto reducir la realización *negativa* de nuestros OT (p. ej.: los RE; el sufrimiento del mundo contemporáneo) como hacer realidad el potencial progreso *positivo* de nuestros OT (p. ej.: tu vida ideal). Ten en cuenta que no se oponen entre sí, ya que pueden y __deben__ paralelizarse, como te diría cualquiera que sepa programar bien.
+ch2.p2 = Imagina tu vida perfecta. Hacer progresar positivamente nuestros OT incluye eso, dentro de lo que es moral y físicamente posible. Una razón por la que trabajo en Project HRPA es que cosas que quiero —como una infancia normal, vivir libre de discapacidad mental / física y vivir la vida siendo yo misma— no estuvieron a mi alcance, y no preveo que lo estén en un futuro cercano (tampoco tengo acceso a terapia).
+ch2.p3 = Esto es la realización del potencial, y a todo el mundo le conviene.
+
+ch3.title = El plan
+ch3.p1 = Yo —y la mayoría, si no la totalidad, del resto de la humanidad— no soy lo bastante lista como para descifrar por mi cuenta cómo mitigar los riesgos para la esperanza y lograr la realización del potencial. Lo intenté durante *cuatro* años, antes de darme cuenta de que el camino hacia adelante es __plural__. La gente junta, especializándose, uniéndose y formando un todo mayor, es suficiente.
+ch3.p2 = El primer objetivo *instrumental* que me planteo al servicio de nuestros objetivos *terminales* es reunir a un grupo de nerds con pasión, para dejar a un lado nuestras diferencias y pensar en conjunto cómo trabajar en esto, formando **el Consejo de Project HRPA**.
+ch3.callout = Así que te invito a unirte a mí para construir un futuro con más esperanza ;)
+ch3.signoff = Mira, de La propuesta de Mirana sobre los riesgos para la esperanza y la realización del potencial, se despide.
+
+contact.title = Contacto
+contact.p1 = Para contactarnos, simplemente abre tu aplicación de correo. Tenemos *todas* las direcciones de correo en línea, así que no hace falta que te preocupes por usar el nombre de usuario correcto, aunque el preferido es `contact`. El spam se enviará al centro de denuncias de fraude de tu jurisdicción. Si no sabes si estás haciendo spam o no, no estás haciendo spam, ¡así que escríbenos con toda confianza! *Porfis, porfis*, no nos mandes spam. De verdad que no nos hace ninguna gracia.
+contact.button = Escribir a contact@projecthrpa.org
+
+footer.words = Texto: Mira
+footer.flower = Flor: Mira
+footer.site = Sitio: Claude
+footer.translation = Traducción: Gemini, revisada por Claude
