@@ -240,11 +240,10 @@ code { font-family: "Oxygen Mono", ui-monospace, monospace; font-size: .92em; }
   box-shadow: 0 1px 2px rgba(0,0,0,.12);
   clip-path: polygon(2% 0, 98% 6%, 100% 32%, 97% 55%, 100% 82%, 98% 100%, 1% 95%, 3% 70%, 0 44%, 2% 20%);
 }
-#flower-factory          { --tape-x: 18%; --tape-r: -3deg; }
+#philosophy              { --tape-x: 18%; --tape-r: -3deg; }
 #hope-risks              { --tape-x: 62%; --tape-r: 2deg; }
 #potential-actualization { --tape-x: 30%; --tape-r: 1.5deg; }
-#why-bother              { --tape-x: 60%; --tape-r: -1.5deg; }
-#the-plan                { --tape-x: 24%; --tape-r: 2.5deg; }
+#the-plan                { --tape-x: 60%; --tape-r: -1.5deg; }
 
 .sheet p { margin: 0 0 1.1em; max-width: var(--measure); }
 .sheet > :last-child { margin-bottom: 0; }
